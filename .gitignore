@@ -1,0 +1,33 @@
+# Segredos: nunca commitar
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Arquivos temporários do Supabase CLI
+supabase/.branches/
+supabase/.temp/
+
+# Skills: os arquivos ficam em .agents/skills (versionados); .claude/skills são atalhos
+# recriados por `npx skills install` em cada computador
+.claude/skills/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+
+# Build das telas
+web/dist/
+web/dist-lib/
+web/dist-demo/
+
+# Taste Skill: histórico, gate, fotos e perfis do Chrome (pesado)
+web/.taste-skill/
+
+# Logins e senhas de teste (só nesta máquina)
+*.local.md
+
+# Rascunho dos planos (superpowers)
+.superpowers/
